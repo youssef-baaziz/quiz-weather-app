@@ -19,9 +19,9 @@ A simple Flutter application that combines a fun quiz game with a real-time weat
 
 ## Screenshots
 
-| Quiz - Correct Answer                  | Quiz - Incorrect Answer                   | Quiz - Final Score                       | Weather - Light Theme                    | Weather - Dark Theme                     |
-|----------------------------------------|-------------------------------------------|------------------------------------------|------------------------------------------|------------------------------------------|
-| ![Correct Answer](screens/quiz_correct.png) | ![Incorrect Answer](screens/quiz_incorrect.png) | ![Final Score](screens/quiz_final.png) | ![Weather Light](screens/weather_light.png) | ![Weather Dark](screens/weather_dark.png) |
+| Quiz - Correct Answer (Dark)           | Quiz - Correct Answer (Light)             | Quiz - Incorrect Answer                  | Quiz - Final Score                       | Weather - Light Theme                    | Weather - Dark Theme                     |
+|----------------------------------------|-------------------------------------------|------------------------------------------|------------------------------------------|------------------------------------------|------------------------------------------|
+| ![Correct Answer Dark](screens/answer-correct-dark.png) | ![Correct Answer Light](screens/answer-correct-light.png) | ![Incorrect Answer](screens/answer-incorrect.png) | ![Final Score](screens/final-note.png) | ![Weather Light](screens/weather-light.png) | ![Weather Dark](screens/weather-dark.png) |
 
 ## Getting Started
 
